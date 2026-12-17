@@ -3,12 +3,12 @@
 Procure por `TODO` no `index.html` para achar cada ponto no código.
 
 ## Dados da Leylanne
-- [ ] **CRFa**: número do registro em "Sobre mim" e no rodapé.
-- [ ] **Cidade / UF**: no `<title>`, nos dados estruturados (schema.org) e na seção Contato.
-- [ ] **Endereço do consultório**: na seção Contato e no schema.org.
-- [ ] **Tipo de atendimento** (presencial, online e/ou domiciliar): passo 2 de "Como funciona", seção Contato e FAQ.
-- [ ] **Formação e especializações**: parágrafo em "Sobre mim".
-- [ ] **Texto do "Sobre mim"**: revisar com a história real dela.
+Já preenchido com base no Instagram dela (ver CHECKLIST-CLIENTE.md). Falta só confirmar com ela:
+- [ ] **CRFa 2-16423**: confirmar o formato. Aparece em "Sobre mim" e no rodapé.
+- [ ] **Região**: Vila Andrade, São Paulo (SP). Já está no título, no schema.org, no contato e no rodapé.
+- [ ] **Endereço completo do consultório**: na seção Contato e no schema.org (ainda falta).
+- [ ] **Atendimento domiciliar**: ela ainda faz? Por enquanto o site diz "presencial e online".
+- [ ] **"Sobre mim"**: texto montado a partir dos posts. Ela precisa revisar e informar a faculdade e os nomes exatos das pós-graduações.
 
 ## Imagens (pasta `images/`)
 - [ ] **Foto do hero** (`leylanne-jaleco.jpg`): hoje é um recorte de um post do Instagram, com só 310x388 px. Trocar pelo arquivo original do ensaio (JPG/WebP, ~800x1000, até ~200 KB).
@@ -18,9 +18,9 @@ Procure por `TODO` no `index.html` para achar cada ponto no código.
 - [ ] Favicon: há um provisório (`favicon.svg`, letra "L"). Trocar pelo logo, se houver.
 
 ## Conteúdo para a Leylanne validar
-- [ ] **Áreas de atuação** (Amamentação, Alimentação, Fala e linguagem): confirmar o que realmente atende.
+- [ ] **Áreas de atuação**: textos baseados nos temas do Instagram dela (amamentação e frênulo, alimentação, fala). Ela precisa validar e dizer se o sono deve entrar.
 - [ ] **Depoimentos**: os 3 atuais são fictícios. Trocar por depoimentos reais **com autorização por escrito** e remover o aviso "Depoimentos ilustrativos".
-- [ ] **FAQ**: validar as respostas sobre idade e frênulo; preencher online, convênio/particular e duração da consulta.
+- [ ] **FAQ**: frênulo e "atende online?" já estão respondidos (validar). Ainda faltam idade mínima, convênio/particular e duração da consulta.
 
 ## Publicação
 - [ ] **Mapa do Google**: se houver atendimento presencial, colar o iframe no lugar do bloco "Mapa do consultório" (instruções no comentário do HTML). Se não, apagar o bloco.
