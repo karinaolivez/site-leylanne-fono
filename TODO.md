@@ -24,7 +24,7 @@ Já preenchido com base no Instagram dela (ver CHECKLIST-CLIENTE.md). Falta só 
 
 ## Publicação
 - [ ] **Mapa do Google**: se houver atendimento presencial, colar o iframe no lugar do bloco "Mapa do consultório" (instruções no comentário do HTML). Se não, apagar o bloco.
-- [ ] **Domínio**: trocar `https://SEU-DOMINIO.com.br/` (canonical, Open Graph e schema.org) pela URL final.
+- [ ] **Domínio**: o site já aponta para `https://fonoleylanne.com.br/` (canonical, Open Graph e schema.org). Falta ligar o domínio à hospedagem (Netlify, Cloudflare Pages ou GitHub Pages) no registro.br.
 - [ ] **Faixa de prévia**: apagar o bloco `preview-banner` no topo do `index.html`.
 
 ## Já configurado
