@@ -278,6 +278,38 @@ p { margin: 0 0 1em; }
   margin: .5rem 0 1.5rem;
 }
 
+/* Formação */
+.credentials {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 1.6rem 1.4rem;
+  margin: 0 0 1.6rem;
+  box-shadow: var(--shadow-sm);
+}
+.credentials h3 { font-size: 1.15rem; margin-bottom: 1rem; }
+.credentials__group + .credentials__group { margin-top: 1rem; }
+.credentials h4 {
+  font-family: var(--font-title);
+  font-size: .82rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--mint-600);
+  margin: 0 0 .4rem;
+}
+.credentials ul { margin: 0; padding-left: 1.1rem; font-size: .95rem; color: var(--text-soft); }
+.credentials li + li { margin-top: .3rem; }
+.credentials li::marker { color: var(--purple-500); }
+.credentials__more { margin-top: 1rem; }
+.credentials__more summary {
+  cursor: pointer;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--purple-700);
+  padding: .3rem 0;
+}
+.credentials__more[open] summary { margin-bottom: .8rem; }
+
 /* Como funciona */
 .steps { list-style: none; margin: 0 0 2.5rem; padding: 0; display: grid; gap: 1.25rem; counter-reset: none; }
 .step {
@@ -302,6 +334,15 @@ p { margin: 0 0 1em; }
 /* Conteúdo gratuito */
 .content-cta { text-align: center; max-width: 44rem; }
 .content-cta p { color: rgba(255,255,255,.88); }
+.content-cta__photo {
+  width: 132px; height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  margin: 0 auto 1.4rem;
+  border: 4px solid var(--mint-300);
+  box-shadow: 0 10px 30px -10px rgba(0,0,0,.45);
+}
 .content-cta__actions { display: flex; flex-direction: column; gap: .8rem; margin-top: 1.8rem; align-items: center; }
 
 /* Depoimentos */
@@ -325,6 +366,28 @@ p { margin: 0 0 1em; }
 }
 .testimonial blockquote { margin: 1rem 0 1rem; font-size: 1.02rem; }
 .testimonial figcaption { font-size: .9rem; font-weight: 700; color: var(--purple-500); }
+
+/* Famílias no Instagram */
+.insta-cta {
+  text-align: center;
+  max-width: 40rem;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 1.5rem;
+  box-shadow: var(--shadow);
+}
+.insta-cta p { color: var(--text-soft); margin-bottom: 1.6rem; }
+.insta-cta .eyebrow { margin-bottom: 1rem; }
+.insta-cta__icon {
+  width: 64px; height: 64px;
+  margin: 0 auto 1rem;
+  display: grid; place-items: center;
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+}
+.insta-cta__icon svg { width: 32px; height: 32px; }
 
 /* FAQ */
 .faq { display: grid; gap: .8rem; }
@@ -372,6 +435,7 @@ p { margin: 0 0 1em; }
   box-shadow: var(--shadow);
   margin-bottom: 2rem;
 }
+.final-cta__photo { width: min(100%, 440px); margin: -1rem auto 1.5rem; }
 .final-cta h2 { font-size: clamp(1.8rem, 6vw, 2.7rem); }
 .final-cta p { color: var(--text-soft); max-width: 30rem; margin: 0 auto 1.8rem; }
 .location { display: grid; gap: 1.25rem; }
