@@ -26,7 +26,7 @@
   <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
 
@@ -77,9 +77,9 @@
 
       <nav class="nav" id="nav" aria-label="Menu principal">
         <ul class="nav__list">
-          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#situacao">Sua situação</a></li>
           <li><a href="#como-ajudo">Como ajudo</a></li>
-          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#sobre">Sobre</a></li>
           <li><a href="#duvidas">Dúvidas</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
@@ -93,93 +93,153 @@
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- HERO: a foto dela vem primeiro no celular -->
     <section class="hero" id="inicio">
       <div class="container hero__inner">
+        <div class="hero__media reveal">
+          <div class="hero__blob">
+            <img src="images/leylanne-jaleco.webp" alt="Leylanne De Robertis, fonoaudióloga, de jaleco lilás e estetoscópio, sorrindo de braços cruzados" width="1080" height="1468" fetchpriority="high">
+          </div>
+          <span class="sticker sticker--1">🎓 Desde 2007</span>
+          <span class="sticker sticker--2">🤱 Amamentação</span>
+          <span class="sticker sticker--3">💜 <small>CRFa</small> 2-16423</span>
+        </div>
         <div class="hero__text reveal">
-          <p class="eyebrow">Prazer, Ley!</p>
-          <h1>Para sua criança <em>mamar, comer e falar</em> melhor.</h1>
-          <p class="lead">Sou fonoaudióloga infantil e consultora em amamentação. Cuido da amamentação, das funções orais e da fala do seu pequeno, com acolhimento para você e para o seu bebê.</p>
+          <p class="eyebrow">Prazer, Ley! 💜</p>
+          <h1>Para sua criança <span class="mark">mamar, comer e falar</span> melhor.</h1>
+          <p class="lead">Sou fonoaudióloga infantil e consultora em amamentação. Cuido do seu pequeno e de você, com acolhimento, da gestação à infância.</p>
           <div class="hero__actions">
             <a class="btn btn--primary btn--lg" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              Agendar minha consulta
+              Falar com a Ley no WhatsApp
             </a>
-            <a class="btn btn--ghost btn--lg" href="#sobre">Conhecer meu trabalho <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="#situacao">Qual é a sua situação? 👇</a>
           </div>
-          <ul class="hero__trust">
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Consultório na Vila Andrade</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Online</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Domiciliar</li>
+          <ul class="hero__where" aria-label="Formatos de atendimento">
+            <li>📍 Consultório na Vila Andrade</li>
+            <li>💻 Online</li>
+            <li>🏠 Em casa (zonas Sul e Oeste)</li>
           </ul>
         </div>
-        <div class="hero__media reveal">
-          <div class="arch arch--outline">
-            <img src="images/leylanne-jaleco.webp" alt="Leylanne De Robertis, fonoaudióloga, de jaleco lilás e estetoscópio, sorrindo de braços cruzados" width="1080" height="1468" fetchpriority="high">
-          </div>
-          <div class="badge badge--a"><strong>Desde 2007</strong>CRFa 2-16423</div>
-          <div class="badge badge--b"><span><svg aria-hidden="true"><use href="#i-heart"/></svg></span>Consultora em<br>Amamentação</div>
-        </div>
       </div>
     </section>
 
-    <!-- FAIXA DE NÚMEROS -->
-    <section class="facts" aria-label="Destaques">
+    <!-- SELETOR: QUAL É A SUA SITUAÇÃO? -->
+    <section class="section section--lilac" id="situacao">
       <div class="container">
-        <ul class="facts__grid">
-          <li><strong>2007</strong><span>Graduada em Fonoaudiologia pelo São Camilo</span></li>
-          <li><strong>~20 anos</strong><span>de atuação em hospitais, domicílios e consultório</span></li>
-          <li><strong>Gestação</strong><span>ao longo de toda a infância</span></li>
-          <li><strong>3 formatos</strong><span>consultório, online e domiciliar</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- PARA QUEM É -->
-    <section class="section" id="para-quem">
-      <div class="container identify">
         <div class="section__head reveal">
-          <p class="eyebrow">Para quem é</p>
-          <h2>Você se reconhece em <em>alguma dessas situações?</em></h2>
-          <p class="identify__close">Se você se identificou, eu posso te ajudar. <em>Fica aqui que eu te ajudo!</em></p>
-          <a class="btn btn--primary" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
-            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-            Quero conversar
-          </a>
+          <p class="eyebrow eyebrow--lilac">Me conta</p>
+          <h2>Qual é a sua <span class="mark">situação</span> hoje?</h2>
+          <p>Toque no que mais parece com o seu momento. Eu te explico como posso ajudar, e a mensagem para o WhatsApp já vai pronta.</p>
         </div>
-        <ul class="checklist reveal">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Dor ou dificuldade para amamentar</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Bebê que não pega o peito direito ou não ganha peso como esperado</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Dúvidas sobre o frênulo da língua (a “linguinha presa”)</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Dificuldade na introdução alimentar, recusa ou seletividade</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Engasgos frequentes durante as mamadas ou refeições</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Atraso ou trocas na fala</li>
-        </ul>
+
+        <div class="situ reveal">
+          <div class="situ__chips" role="tablist" aria-label="Situações">
+            <button class="chip" type="button" role="tab" id="tab-dor" aria-controls="p-dor" aria-selected="true"><span class="chip__emoji" aria-hidden="true">🤱</span>Dor para amamentar</button>
+            <button class="chip" type="button" role="tab" id="tab-pega" aria-controls="p-pega" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🍼</span>Pega ou ganho de peso</button>
+            <button class="chip" type="button" role="tab" id="tab-frenulo" aria-controls="p-frenulo" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">👅</span>Linguinha presa</button>
+            <button class="chip" type="button" role="tab" id="tab-alimentacao" aria-controls="p-alimentacao" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🥦</span>Introdução alimentar</button>
+            <button class="chip" type="button" role="tab" id="tab-engasgo" aria-controls="p-engasgo" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">😮‍💨</span>Engasgos</button>
+            <button class="chip" type="button" role="tab" id="tab-fala" aria-controls="p-fala" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🗣️</span>Fala</button>
+            <button class="chip" type="button" role="tab" id="tab-gestacao" aria-controls="p-gestacao" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🤰</span>Estou grávida</button>
+          </div>
+
+          <div class="situ__panel is-active" role="tabpanel" id="p-dor" aria-labelledby="tab-dor">
+            <div class="situ__emoji" aria-hidden="true">🤱</div>
+            <div>
+              <h3>Amamentar está doendo</h3>
+              <p>Dor ao amamentar é um sinal de que algo merece atenção, e você não precisa passar por isso sozinha. Na avaliação, eu observo a mamada de perto e te oriento passo a passo.</p>
+              <ul class="situ__list"><li>Avaliação da pega e da posição</li><li>Avaliação da sucção e da boquinha do bebê</li><li>Plano de cuidado para você e para o bebê</li></ul>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20sentindo%20dor%20para%20amamentar%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+
+          <div class="situ__panel" role="tabpanel" id="p-pega" aria-labelledby="tab-pega">
+            <div class="situ__emoji" aria-hidden="true">🍼</div>
+            <div>
+              <h3>O bebê não pega o peito direito ou não ganha peso como esperado</h3>
+              <p>Cada bebê tem o seu jeito de mamar. Eu avalio como ele suga, como está a pega e o que pode estar dificultando, e construímos juntas um caminho possível para a sua rotina.</p>
+              <ul class="situ__list"><li>Avaliação da mamada completa</li><li>Orientações sobre pega, posição e produção de leite</li><li>Acompanhamento de perto nas próximas semanas</li></ul>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20beb%C3%AA%20est%C3%A1%20com%20dificuldade%20na%20pega/ganho%20de%20peso%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+
+          <div class="situ__panel" role="tabpanel" id="p-frenulo" aria-labelledby="tab-frenulo">
+            <div class="situ__emoji" aria-hidden="true">👅</div>
+            <div>
+              <h3>Dúvidas sobre o frênulo da língua</h3>
+              <p>A “linguinha presa” gera muita dúvida. Eu avalio o frênulo e, principalmente, como o bebê usa a língua para mamar, e te explico com calma o resultado e os próximos passos.</p>
+              <ul class="situ__list"><li>Avaliação do frênulo da língua</li><li>Avaliação da função da língua na mamada</li><li>Acompanhamento depois da frenotomia, quando indicada</li></ul>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20d%C3%BAvidas%20sobre%20o%20fr%C3%AAnulo%20%28linguinha%29%20do%20meu%20beb%C3%AA%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+
+          <div class="situ__panel" role="tabpanel" id="p-alimentacao" aria-labelledby="tab-alimentacao">
+            <div class="situ__emoji" aria-hidden="true">🥦</div>
+            <div>
+              <h3>A introdução alimentar está difícil</h3>
+              <p>Recusa, seletividade ou dificuldade para mastigar deixam qualquer refeição tensa. Eu avalio as funções orais do seu pequeno e te ajudo a tornar a hora de comer mais tranquila, respeitando o tempo dele.</p>
+              <ul class="situ__list"><li>Avaliação da mastigação e da deglutição</li><li>Orientações práticas para as refeições</li><li>Acompanhamento conforme a necessidade</li></ul>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20com%20dificuldade%20na%20introdu%C3%A7%C3%A3o%20alimentar%20do%20meu%20filho%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+
+          <div class="situ__panel" role="tabpanel" id="p-engasgo" aria-labelledby="tab-engasgo">
+            <div class="situ__emoji" aria-hidden="true">😮‍💨</div>
+            <div>
+              <h3>Engasgos frequentes nas mamadas ou refeições</h3>
+              <p>Engasgos frequentes assustam. Eu avalio como o seu pequeno suga, mastiga e engole, e te oriento sobre como deixar as mamadas e as refeições mais seguras.</p>
+              <ul class="situ__list"><li>Avaliação da sucção, da mastigação e da deglutição</li><li>Orientações de posição e de ritmo</li><li>Encaminhamento a outros profissionais, quando necessário</li></ul>
+              <p class="situ__note">Em caso de engasgo com falta de ar, procure atendimento de emergência imediatamente.</p>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20tem%20engasgos%20frequentes%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+
+          <div class="situ__panel" role="tabpanel" id="p-fala" aria-labelledby="tab-fala">
+            <div class="situ__emoji" aria-hidden="true">🗣️</div>
+            <div>
+              <h3>Atraso ou trocas na fala</h3>
+              <p>Eu também trocava sons quando era criança, e foi isso que me fez ser fono. Eu avalio a fala e a linguagem do seu pequeno e te dou orientações para estimular a comunicação no dia a dia.</p>
+              <ul class="situ__list"><li>Avaliação da fala e da linguagem</li><li>Orientações práticas para a família</li><li>Acompanhamento do desenvolvimento</li></ul>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20d%C3%BAvidas%20sobre%20a%20fala%20do%20meu%20filho%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+
+          <div class="situ__panel" role="tabpanel" id="p-gestacao" aria-labelledby="tab-gestacao">
+            <div class="situ__emoji" aria-hidden="true">🤰</div>
+            <div>
+              <h3>Estou grávida e quero me preparar</h3>
+              <p>Dá para começar antes do bebê chegar. Na preparação para a amamentação, conversamos sobre os primeiros dias, a pega, a rotina e o que esperar, para você chegar mais segura nesse momento.</p>
+              <ul class="situ__list"><li>Preparação para a amamentação</li><li>Orientações para os primeiros dias de vida</li><li>Acompanhamento depois do nascimento</li></ul>
+              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20gr%C3%A1vida%20e%20gostaria%20de%20me%20preparar%20para%20a%20amamenta%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- COMO EU AJUDO: três pilares definidos pela Leylanne -->
-    <section class="section section--lilac" id="como-ajudo">
+    <!-- COMO EU AJUDO: três pilares -->
+    <section class="section" id="como-ajudo">
       <div class="container">
-        <div class="section__head section__head--center reveal">
+        <div class="section__head reveal">
           <p class="eyebrow">Como eu ajudo</p>
-          <h2>Três pilares para o <em>desenvolvimento</em> do seu pequeno</h2>
+          <h2>Três pilares do meu <span class="mark">cuidado</span></h2>
         </div>
         <div class="pillars">
-          <article class="pillar reveal">
-            <div class="pillar__icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></div>
+          <article class="pillar pillar--lilac reveal">
+            <div class="pillar__emoji" aria-hidden="true">🤱</div>
             <h3>Amamentação</h3>
             <p>Da preparação na gestação aos primeiros dias de vida e além, com avaliação cuidadosa e orientação para você e para o bebê.</p>
-            <ul class="tags"><li>Pega e mamada</li><li>Dor ao amamentar</li><li>Produção de leite</li><li>Frênulo da língua</li><li>Pós-frenotomia</li><li>Volta ao trabalho</li></ul>
+            <ul class="tags"><li>Pega e mamada</li><li>Dor ao amamentar</li><li>Produção de leite</li><li>Frênulo</li><li>Pós-frenotomia</li><li>Volta ao trabalho</li></ul>
           </article>
-          <article class="pillar reveal">
-            <div class="pillar__icon"><svg aria-hidden="true"><use href="#i-lips"/></svg></div>
+          <article class="pillar pillar--mint reveal">
+            <div class="pillar__emoji" aria-hidden="true">👄</div>
             <h3>Motricidade orofacial</h3>
             <p>Avaliação e acompanhamento das funções orais, respeitando o tempo e as necessidades de cada criança.</p>
             <ul class="tags"><li>Sucção</li><li>Mastigação</li><li>Deglutição</li><li>Respiração</li><li>Introdução alimentar</li><li>Engasgos</li></ul>
           </article>
-          <article class="pillar reveal">
-            <div class="pillar__icon"><svg aria-hidden="true"><use href="#i-speech"/></svg></div>
+          <article class="pillar pillar--blush reveal">
+            <div class="pillar__emoji" aria-hidden="true">💬</div>
             <h3>Fala e linguagem infantil</h3>
             <p>Avaliação e acompanhamento do desenvolvimento da comunicação, com orientações práticas para o dia a dia.</p>
             <ul class="tags"><li>Atraso de fala</li><li>Trocas de sons</li><li>Linguagem</li><li>Comunicação alternativa</li></ul>
@@ -189,40 +249,39 @@
     </section>
 
     <!-- SOBRE MIM -->
-    <section class="section" id="sobre">
+    <section class="section section--blush" id="sobre">
       <div class="container about">
         <div class="about__media reveal">
-          <div class="arch">
+          <div class="about__photo">
             <img src="images/leylanne-palestra.jpg" alt="Leylanne De Robertis falando ao microfone durante uma palestra em congresso" width="800" height="1422" loading="lazy" decoding="async">
           </div>
-          <p class="about__quote">“Fica aqui que eu te ajudo!”<small>LEYLANNE DE ROBERTIS</small></p>
+          <p class="about__bubble">Fica aqui que eu te ajudo! 💜</p>
         </div>
         <div class="about__text reveal">
-          <p class="eyebrow">Sobre mim</p>
-          <h2>Prazer, <em>Ley!</em></h2>
+          <p class="eyebrow eyebrow--lilac">Sobre mim</p>
+          <h2>Prazer, <span class="mark">Ley!</span></h2>
           <p>Sou a Leylanne De Robertis, <strong>fonoaudióloga infantil e consultora em amamentação</strong>. Sou graduada em Fonoaudiologia pelo Centro Universitário São Camilo, em São Paulo, desde 2007, e há quase duas décadas atuo em hospitais, ambulatórios, domicílios e consultório. Também sou a voz por trás do <strong>Fonoessence</strong> e do podcast <strong>“Fono, Pod?”</strong>.</p>
           <p>Quando criança, eu trocava sons na fala, e foi ali que decidi ser fono. Foi numa UTI neonatal que vivi a experiência que mudou a minha forma de trabalhar.</p>
-          <p>Minhas formações em sono infantil e em educação parental ampliam o meu olhar clínico: me ajudam a entender o desenvolvimento da criança como um todo, com o comportamento, os vínculos e a rotina da família. Meu trabalho é olhar para o seu pequeno com atenção e para você com carinho, com avaliação cuidadosa, orientação clara e acompanhamento de perto.</p>
+          <p>Minhas formações em sono infantil e em educação parental ampliam o meu olhar clínico: me ajudam a entender o desenvolvimento da criança como um todo, com o comportamento, os vínculos e a rotina da família. Meu trabalho é olhar para o seu pequeno com atenção e para você com carinho.</p>
 
           <div class="signature">
-            <span class="signature__mark" aria-hidden="true"><svg><use href="#i-badge"/></svg></span>
+            <span class="signature__emoji" aria-hidden="true">🎓</span>
             <div><strong>Fonoaudióloga Infantil e Consultora em Amamentação</strong><span>CRFa 2-16423</span></div>
           </div>
 
-          <div class="credentials">
-            <h3>Formação</h3>
-            <p class="cred-label">Graduação</p>
-            <ul class="cred-list">
-              <li><span class="year">2007</span><span class="what">Fonoaudiologia<span class="where">Centro Universitário São Camilo</span></span></li>
-            </ul>
-            <p class="cred-label">Pós-graduações e especializações</p>
-            <ul class="cred-list">
-              <li><span class="year">2026</span><span class="what">Fala: Avaliação e Intervenção Baseada em Evidências<span class="where">Instituto Vivaion</span></span></li>
-              <li><span class="year">2026</span><span class="what">Comunicação Aumentativa e Alternativa (CAA)<span class="where">Instituto Vivaion</span></span></li>
-              <li><span class="year">2016</span><span class="what">Voz<span class="where">Faculdade de Ciências Médicas da Santa Casa de São Paulo</span></span></li>
-            </ul>
-            <details class="credentials__more">
-              <summary>Ver aprimoramentos e formações complementares</summary>
+          <details class="credentials">
+            <summary>Ver minha formação completa</summary>
+            <div class="credentials__body">
+              <p class="cred-label">Graduação</p>
+              <ul class="cred-list">
+                <li><span class="year">2007</span><span class="what">Fonoaudiologia<span class="where">Centro Universitário São Camilo</span></span></li>
+              </ul>
+              <p class="cred-label">Pós-graduações e especializações</p>
+              <ul class="cred-list">
+                <li><span class="year">2026</span><span class="what">Fala: Avaliação e Intervenção Baseada em Evidências<span class="where">Instituto Vivaion</span></span></li>
+                <li><span class="year">2026</span><span class="what">Comunicação Aumentativa e Alternativa (CAA)<span class="where">Instituto Vivaion</span></span></li>
+                <li><span class="year">2016</span><span class="what">Voz<span class="where">Faculdade de Ciências Médicas da Santa Casa de São Paulo</span></span></li>
+              </ul>
               <p class="cred-label">Aprimoramentos e aperfeiçoamentos</p>
               <ul class="cred-list">
                 <li><span class="year">2019</span><span class="what">Linguagem<span class="where">GEAD</span></span></li>
@@ -238,8 +297,8 @@
                 <li><span class="year">2021</span><span class="what">Educação do Sono Infantil e Bem-estar Familiar<span class="where">IFFW</span></span></li>
                 <li><span class="year">—</span><span class="what">Laserterapia</span></li>
               </ul>
-            </details>
-          </div>
+            </div>
+          </details>
           <a class="btn btn--primary" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
             Quero conversar com a Ley
@@ -248,34 +307,57 @@
       </div>
     </section>
 
+    <!-- CONHEÇA A LEY: vídeo do podcast + Instagram (no lugar dos depoimentos, até chegarem depoimentos autorizados) -->
+    <section class="section" id="conteudo">
+      <div class="container watch">
+        <div class="reveal">
+          <button class="video" type="button" data-video="0sjHAwKrLLA" aria-label="Assistir ao episódio 1 do podcast Fono, Pod?, com a história da Leylanne">
+            <img src="https://i.ytimg.com/vi/0sjHAwKrLLA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5-13-7.5Z"/></svg></span>
+            <span class="video__label">Fono, Pod? · Ep. 1: a história real por trás do podcast</span>
+          </button>
+        </div>
+        <div class="watch__text reveal">
+          <p class="eyebrow">Me conheça de perto</p>
+          <h2>Dá o play e <span class="mark">vem me conhecer</span> 🎙️</h2>
+          <p>No podcast <strong>Fono, Pod?</strong> eu conto a minha história e converso sobre amamentação, chupeta, mamadeira e fala. No Instagram você acompanha o dia a dia do consultório e as histórias das famílias que acompanho.</p>
+          <div class="handle">
+            <img src="images/leylanne-retrato.webp" alt="" width="1080" height="1350" loading="lazy" decoding="async">
+            <div><strong>@fonoleylanne</strong><span>Dicas sobre amamentação, alimentação e fala</span></div>
+          </div>
+          <div class="watch__actions">
+            <a class="btn btn--primary" href="https://www.instagram.com/fonoleylanne/" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+              Me siga no Instagram
+            </a>
+            <a class="btn btn--outline" href="https://www.youtube.com/@LeylanneDeRobertisFonoessence" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg>
+              Ver no YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- COMO FUNCIONA -->
-    <section class="section section--blush" id="como-funciona">
+    <section class="section section--mint" id="como-funciona">
       <div class="container">
-        <div class="section__head section__head--center reveal">
-          <p class="eyebrow">Como funciona a consulta</p>
-          <h2>Do primeiro “oi” ao <em>acompanhamento</em></h2>
+        <div class="section__head reveal">
+          <p class="eyebrow">Como funciona</p>
+          <h2>Simples, do primeiro <span class="mark mark--lilac">“oi”</span> ao acompanhamento</h2>
         </div>
         <ol class="steps">
           <li class="step reveal">
-            <span class="step__num">1</span>
-            <div>
-              <h3>Você me chama no WhatsApp</h3>
-              <p>Conta um pouquinho do que está acontecendo com você e com o seu pequeno.</p>
-            </div>
+            <span class="step__num" aria-hidden="true">💬</span>
+            <div><span class="step__tag">Passo 1</span><h3>Você me chama no WhatsApp</h3><p>Conta um pouquinho do que está acontecendo com você e com o seu pequeno.</p></div>
           </li>
           <li class="step reveal">
-            <span class="step__num">2</span>
-            <div>
-              <h3>Agendamos a avaliação</h3>
-              <p>No consultório, na Vila Andrade (SP), online ou em casa, nas zonas Sul e Oeste de São Paulo. Os atendimentos duram de 50 a 60 minutos.</p>
-            </div>
+            <span class="step__num" aria-hidden="true">📅</span>
+            <div><span class="step__tag">Passo 2</span><h3>Agendamos a avaliação</h3><p>No consultório, online ou em casa. Os atendimentos duram de 50 a 60 minutos.</p></div>
           </li>
           <li class="step reveal">
-            <span class="step__num">3</span>
-            <div>
-              <h3>Plano de cuidado</h3>
-              <p>Você recebe orientações e um plano de cuidado e acompanhamento pensado para a sua criança.</p>
-            </div>
+            <span class="step__num" aria-hidden="true">🌱</span>
+            <div><span class="step__tag">Passo 3</span><h3>Plano de cuidado</h3><p>Você recebe orientações e um plano de acompanhamento pensado para a sua criança.</p></div>
           </li>
         </ol>
         <div class="center reveal">
@@ -287,53 +369,12 @@
       </div>
     </section>
 
-    <!-- FONO, POD? -->
-    <section class="section podcast" id="conteudo">
-      <div class="container podcast__inner">
-        <div class="podcast__photo reveal">
-          <img src="images/leylanne-retrato.webp" alt="Leylanne De Robertis sorrindo, de blusa branca" width="1080" height="1350" loading="lazy" decoding="async">
-        </div>
-        <div class="reveal">
-          <p class="eyebrow eyebrow--light">Conteúdo gratuito</p>
-          <h2>Fono, <em>pod?</em></h2>
-          <p>No podcast, no Instagram e no canal Fonoessence, no YouTube, eu compartilho dicas sobre amamentação, alimentação e fala infantil. Conteúdo educativo, baseado em ciência e feito com carinho para as famílias.</p>
-          <div class="podcast__actions">
-            <a class="btn btn--light" href="https://www.youtube.com/@LeylanneDeRobertisFonoessence" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg>
-              Assistir no YouTube
-            </a>
-            <a class="btn btn--outline-light" href="https://www.instagram.com/fonoleylanne/" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
-              Me siga no Instagram
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAMÍLIAS NO INSTAGRAM (no lugar dos depoimentos, até chegarem depoimentos autorizados) -->
-    <section class="section section--lilac" id="familias">
-      <div class="container">
-        <div class="insta reveal">
-          <div class="insta__icon" aria-hidden="true"><svg><use href="#i-instagram"/></svg></div>
-          <div>
-            <h2>Acompanhe o dia a dia do <em>consultório</em></h2>
-            <p>No Instagram você conhece de perto o meu trabalho, as histórias das famílias que acompanho e dicas para o dia a dia.</p>
-          </div>
-          <a class="btn btn--primary" href="https://www.instagram.com/fonoleylanne/" target="_blank" rel="noopener">
-            <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
-            Ver @fonoleylanne
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- PERGUNTAS FREQUENTES -->
-    <section class="section" id="duvidas">
+    <section class="section section--lilac" id="duvidas">
       <div class="container container--narrow">
         <div class="section__head reveal">
-          <p class="eyebrow">Dúvidas</p>
-          <h2>Perguntas <em>frequentes</em></h2>
+          <p class="eyebrow eyebrow--lilac">Dúvidas</p>
+          <h2>Perguntas <span class="mark">frequentes</span></h2>
         </div>
         <div class="faq reveal">
           <details class="faq__item">
@@ -357,20 +398,20 @@
             <div class="faq__body"><p>Os atendimentos duram de 50 a 60 minutos, conforme a modalidade e as necessidades de cada criança.</p></div>
           </details>
         </div>
-        <p class="faq__more reveal">Ficou com outra dúvida? <a href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">Me chama no WhatsApp</a>.</p>
+        <p class="faq__more reveal">Ficou com outra dúvida? <a href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">Me chama no WhatsApp</a> 💬</p>
       </div>
     </section>
 
     <!-- CONTATO FINAL -->
-    <section class="section section--lilac" id="contato">
+    <section class="section" id="contato">
       <div class="container">
         <div class="final reveal">
           <div class="final__photo">
             <img src="images/leylanne-consultorio.jpg" alt="Leylanne De Robertis sorrindo em sua mesa de atendimento, com notebook e uma almofada de amamentação" width="810" height="444" loading="lazy" decoding="async">
           </div>
           <div class="final__text">
-            <p class="eyebrow eyebrow--light">Agende sua consulta</p>
-            <h2>Vamos cuidar juntas do seu <em>pequeno?</em></h2>
+            <p class="eyebrow">Te espero 💜</p>
+            <h2>Vamos cuidar juntas do seu pequeno?</h2>
             <p>Me chama no WhatsApp e conta o que está acontecendo. Eu te respondo com carinho.</p>
             <a class="btn btn--primary btn--lg" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
@@ -381,10 +422,10 @@
         <div class="location reveal">
           <div class="location__info">
             <h3>Onde atendo</h3>
-            <div class="place"><span class="place__icon" aria-hidden="true"><svg><use href="#i-pin"/></svg></span><div><strong>Consultório</strong>Rua Jandiatuba, 143, Sala 705<br>Vila Andrade, São Paulo (SP) · CEP 05716-150</div></div>
-            <div class="place"><span class="place__icon" aria-hidden="true"><svg><use href="#i-video"/></svg></span><div><strong>Online</strong>Conforme a indicação de cada caso</div></div>
-            <div class="place"><span class="place__icon" aria-hidden="true"><svg><use href="#i-home"/></svg></span><div><strong>Domiciliar</strong>Zonas Sul e Oeste de São Paulo</div></div>
-            <div class="place"><span class="place__icon" aria-hidden="true"><svg><use href="#i-whatsapp"/></svg></span><div><strong>WhatsApp</strong><a href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">(11) 98290-5103</a></div></div>
+            <div class="place"><span class="place__emoji" aria-hidden="true">📍</span><div><strong>Consultório</strong>Rua Jandiatuba, 143, Sala 705<br>Vila Andrade, São Paulo (SP) · CEP 05716-150</div></div>
+            <div class="place"><span class="place__emoji" aria-hidden="true">💻</span><div><strong>Online</strong>Conforme a indicação de cada caso</div></div>
+            <div class="place"><span class="place__emoji" aria-hidden="true">🏠</span><div><strong>Domiciliar</strong>Zonas Sul e Oeste de São Paulo</div></div>
+            <div class="place"><span class="place__emoji" aria-hidden="true">💬</span><div><strong>WhatsApp</strong><a href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">(11) 98290-5103</a></div></div>
           </div>
           <div class="location__map">
             <iframe src="https://www.google.com/maps?q=Rua+Jandiatuba,+143,+Vila+Andrade,+S%C3%A3o+Paulo+-+SP,+05716-150&amp;output=embed" title="Mapa do consultório na Rua Jandiatuba, 143, Vila Andrade, São Paulo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
@@ -422,15 +463,6 @@
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.07.89.9-2.99-.2-.31a8.2 8.2 0 1 1 6.85 3.74Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.73 2.73 0 0 0-.85 2.03c0 1.2.87 2.36 1 2.52.12.17 1.71 2.61 4.15 3.66 1.54.67 2.14.72 2.91.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.17-.47-.29Z"/></symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
     <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.77-1.77C18.27 5 12 5 12 5s-6.27 0-7.83.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.77 1.77C5.73 19 12 19 12 19s6.27 0 7.83-.43a2.5 2.5 0 0 0 1.77-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></g></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.3A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.8c0 5.7-7.5 10.3-7.5 10.3Z"/><path d="M9.2 11.8c.8 1 1.7 1.5 2.8 1.5s2-.5 2.8-1.5"/></g></symbol>
-    <symbol id="i-lips" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c2.2-3.3 4.6-5 6.3-5 1.3 0 2.1.8 3.2.8s1.9-.8 3.2-.8c1.7 0 4.1 1.7 6.3 5-2.6 3.6-5.8 5.3-9.5 5.3S5.1 15.6 2.5 12Z"/><path d="M2.5 12c3 .9 6.2 1.3 9.5 1.3s6.5-.4 9.5-1.3"/></g></symbol>
-    <symbol id="i-speech" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12Z"/><path d="M9 11h.01M12.5 11h.01M16 11h.01"/></g></symbol>
-    <symbol id="i-badge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m9.7 9 1.6 1.6 3-3"/><path d="M8.5 13.6 7 21l5-2.6 5 2.6-1.5-7.4"/></g></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
-    <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></g></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h13V9"/><path d="M10 20v-5.5h4V20"/></g></symbol>
   </svg>
 
   <script src="js/main.js" defer></script>

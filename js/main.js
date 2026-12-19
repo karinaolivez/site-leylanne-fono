@@ -50,6 +50,45 @@
     });
   });
 
+  // Seletor "Qual é a sua situação?" (abas acessíveis, setas do teclado)
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.situ__chips [role="tab"]'));
+  function selectTab(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (panel) panel.classList.toggle('is-active', on);
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { selectTab(tab, false); });
+    tab.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = tabs[(i + 1) % tabs.length];
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (e.key === 'Home') next = tabs[0];
+      else if (e.key === 'End') next = tabs[tabs.length - 1];
+      if (next) { e.preventDefault(); selectTab(next, true); }
+    });
+  });
+
+  // Vídeo: só carrega o YouTube quando a pessoa toca no play
+  document.querySelectorAll('.video[data-video]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + btn.getAttribute('data-video') + '?autoplay=1&rel=0';
+      iframe.title = btn.getAttribute('aria-label');
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      var box = document.createElement('div');
+      box.className = 'video';
+      box.appendChild(iframe);
+      btn.replaceWith(box);
+    });
+  });
+
   // Animações de entrada ao rolar
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
