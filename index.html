@@ -36,7 +36,7 @@
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
     "name": "Leylanne De Robertis | Fonoaudióloga Infantil e Consultora em Amamentação",
-    "alternateName": "Fonoessence",
+    "alternateName": "FonoEssence",
     "description": "Atendimento fonoaudiológico em amamentação, motricidade orofacial e fala e linguagem infantil, em consultório, online e domiciliar.",
     "url": "https://fonoleylanne.com.br/",
     "image": "https://fonoleylanne.com.br/images/og-image.jpg",
@@ -77,8 +77,8 @@
 
       <nav class="nav" id="nav" aria-label="Menu principal">
         <ul class="nav__list">
-          <li><a href="#situacao">Sua situação</a></li>
-          <li><a href="#como-ajudo">Como ajudo</a></li>
+          <li><a href="#situacao">Como ajudo</a></li>
+          <li><a href="#como-ajudo">Áreas</a></li>
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#duvidas">Dúvidas</a></li>
           <li><a href="#contato">Contato</a></li>
@@ -100,174 +100,284 @@
           <div class="hero__blob">
             <img src="images/leylanne-jaleco.webp" alt="Leylanne De Robertis, fonoaudióloga, de jaleco lilás e estetoscópio, sorrindo de braços cruzados" width="1080" height="1468" fetchpriority="high">
           </div>
-          <span class="sticker sticker--1">🎓 Desde 2007</span>
-          <span class="sticker sticker--2">🤱 Amamentação</span>
-          <span class="sticker sticker--3">💜 Acolhimento</span>
         </div>
         <div class="hero__text reveal">
-          <p class="eyebrow">Prazer, Ley! 💜</p>
+          <p class="eyebrow">Fonoaudiologia infantil e amamentação</p>
           <h1>Para sua criança <span class="mark">mamar, comer e falar</span> melhor.</h1>
-          <p class="lead">Sou fonoaudióloga infantil e consultora em amamentação. Cuido do seu pequeno e de você, com acolhimento, da gestação à infância.</p>
+          <p class="lead">Sou Leylanne De Robertis, fonoaudióloga infantil e consultora em amamentação. Há quase duas décadas, uno ciência, experiência clínica e cuidado individualizado para acompanhar crianças e famílias, da gestação à infância.</p>
           <div class="hero__actions">
             <a class="btn btn--primary btn--lg" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              Falar com a Ley no WhatsApp
+              Entre em contato pelo WhatsApp
             </a>
-            <a class="btn btn--ghost btn--lg" href="#situacao">Qual é a sua situação? 👇</a>
+            <a class="btn btn--ghost btn--lg" href="#situacao">Como posso ajudar? 👇</a>
           </div>
           <ul class="hero__where" aria-label="Formatos de atendimento">
             <li>📍 Consultório na Vila Andrade</li>
             <li>💻 Online</li>
-            <li>🏠 Em casa (zonas Sul e Oeste)</li>
+            <li>🏠 Domiciliar (zonas Sul e Oeste)</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SELETOR: QUAL É A SUA SITUAÇÃO? -->
+    <!-- AUTORIDADE PROFISSIONAL: faixa logo abaixo do topo -->
+    <section class="trust" aria-label="Experiência profissional">
+      <ul class="container trust__list">
+        <li class="trust__item reveal"><span class="trust__emoji" aria-hidden="true">🎓</span><div><strong>Desde 2007</strong><span>Formada pelo Centro Universitário São Camilo</span></div></li>
+        <li class="trust__item reveal"><span class="trust__emoji" aria-hidden="true">🤱</span><div><strong>Consultora em amamentação</strong><span>Instituto Lactar Brasil</span></div></li>
+        <li class="trust__item reveal"><span class="trust__emoji" aria-hidden="true">🏥</span><div><strong>Experiência hospitalar</strong><span>Albert Einstein, São Camilo e M’Boi Mirim</span></div></li>
+        <li class="trust__item reveal"><span class="trust__emoji" aria-hidden="true">👶</span><div><strong>UTI neonatal e pediátrica</strong><span>Maternidades, UTIs, ambulatórios e consultório</span></div></li>
+      </ul>
+    </section>
+
+    <!-- SELETOR: COMO POSSO AJUDAR? (área → situação) -->
     <section class="section section--lilac" id="situacao">
       <div class="container">
         <div class="section__head reveal">
-          <p class="eyebrow eyebrow--lilac">Me conta</p>
-          <h2>Qual é a sua <span class="mark">situação</span> hoje?</h2>
-          <p>Toque na opção que mais se parece com o seu momento. Eu te explico como posso ajudar, e a mensagem para o WhatsApp já vai pronta.</p>
+          <p class="eyebrow eyebrow--lilac">Como posso ajudar?</p>
+          <h2>Como posso ajudar <span class="mark">sua família</span> hoje?</h2>
+          <p>Selecione a situação que mais se aproxima da sua necessidade e conheça as possibilidades de atendimento. A mensagem para o WhatsApp já vai pronta.</p>
         </div>
 
         <div class="situ reveal">
-          <div class="situ__chips" role="tablist" aria-label="Situações">
-            <button class="chip" type="button" role="tab" id="tab-dor" aria-controls="p-dor" aria-selected="true"><span class="chip__emoji" aria-hidden="true">🤱</span>Dor para amamentar</button>
-            <button class="chip" type="button" role="tab" id="tab-pega" aria-controls="p-pega" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🍼</span>Pega ou ganho de peso</button>
-            <button class="chip" type="button" role="tab" id="tab-frenulo" aria-controls="p-frenulo" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">👅</span>Linguinha presa</button>
-            <button class="chip" type="button" role="tab" id="tab-alimentacao" aria-controls="p-alimentacao" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🥦</span>Introdução alimentar</button>
-            <button class="chip" type="button" role="tab" id="tab-engasgo" aria-controls="p-engasgo" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">😮‍💨</span>Engasgos</button>
-            <button class="chip" type="button" role="tab" id="tab-fala" aria-controls="p-fala" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🗣️</span>Fala</button>
-            <button class="chip" type="button" role="tab" id="tab-gestacao" aria-controls="p-gestacao" aria-selected="false" tabindex="-1"><span class="chip__emoji" aria-hidden="true">🤰</span>Estou grávida</button>
+          <div class="area-tabs" role="tablist" aria-label="Áreas de atendimento">
+            <button class="area-tab area-tab--0" type="button" role="tab" id="tab-amamentacao" aria-controls="p-amamentacao" aria-selected="true"><span class="area-tab__emoji" aria-hidden="true">🤱</span><span class="area-tab__name">Amamentação</span><span class="area-tab__sub">Da gestação ao desmame</span></button>
+            <button class="area-tab area-tab--1" type="button" role="tab" id="tab-motricidade" aria-controls="p-motricidade" aria-selected="false" tabindex="-1"><span class="area-tab__emoji" aria-hidden="true">👄</span><span class="area-tab__name">Motricidade orofacial</span><span class="area-tab__sub">Sugar, mastigar, engolir e respirar</span></button>
+            <button class="area-tab area-tab--2" type="button" role="tab" id="tab-fala" aria-controls="p-fala" aria-selected="false" tabindex="-1"><span class="area-tab__emoji" aria-hidden="true">💬</span><span class="area-tab__name">Fala e linguagem</span><span class="area-tab__sub">Falar, compreender e se comunicar</span></button>
           </div>
-
-          <div class="situ__panel is-active" role="tabpanel" id="p-dor" aria-labelledby="tab-dor">
-            <div class="situ__emoji" aria-hidden="true">🤱</div>
-            <div>
-              <h3>Amamentar está doendo</h3>
-              <p>Dor ao amamentar é um sinal de que algo merece atenção, e você não precisa passar por isso sozinha. Na avaliação, eu observo a mamada de perto e te oriento passo a passo.</p>
-              <ul class="situ__list"><li>Avaliação da pega e da posição</li><li>Avaliação da sucção e da boquinha do bebê</li><li>Plano de cuidado para você e para o bebê</li></ul>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20sentindo%20dor%20para%20amamentar%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+          <div class="area-panel is-active" role="tabpanel" id="p-amamentacao" aria-labelledby="tab-amamentacao">
+            <h3 class="area-panel__title">🤱 Amamentação</h3>
+            <div class="area-panel__grid">
+              <div class="situ__chips" role="tablist" aria-label="Situações em Amamentação" aria-orientation="vertical">
+                <button class="chip" type="button" role="tab" id="tab-gestacao" aria-controls="p-gestacao" aria-selected="true">Estou grávida</button>
+                <button class="chip" type="button" role="tab" id="tab-dor" aria-controls="p-dor" aria-selected="false" tabindex="-1">Sinto dor ao amamentar</button>
+                <button class="chip" type="button" role="tab" id="tab-pega" aria-controls="p-pega" aria-selected="false" tabindex="-1">Dificuldade na pega</button>
+                <button class="chip" type="button" role="tab" id="tab-leite" aria-controls="p-leite" aria-selected="false" tabindex="-1">Dúvidas sobre a produção de leite</button>
+                <button class="chip" type="button" role="tab" id="tab-desmame" aria-controls="p-desmame" aria-selected="false" tabindex="-1">Desmame</button>
+              </div>
+              <div class="situ__panels">
+              <div class="situ__panel is-active" role="tabpanel" id="p-gestacao" aria-labelledby="tab-gestacao">
+                <div class="situ__emoji" aria-hidden="true">🤰</div>
+                <div>
+                  <h3>Estou grávida e quero me preparar</h3>
+                  <p>A preparação pode começar antes mesmo da chegada do bebê. Conversamos sobre os primeiros dias, a pega, a rotina e o que esperar, para que você chegue mais segura a esse momento.</p>
+                  <ul class="situ__list"><li>Preparação para a amamentação</li><li>Orientações para os primeiros dias de vida</li><li>Acompanhamento após o nascimento</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20gr%C3%A1vida%2C%20quero%20me%20preparar%20para%20a%20amamenta%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-dor" aria-labelledby="tab-dor">
+                <div class="situ__emoji" aria-hidden="true">💗</div>
+                <div>
+                  <h3>Amamentar está doendo</h3>
+                  <p>Dor ao amamentar é um sinal de que algo merece atenção, e você não precisa enfrentar isso sozinha. Na avaliação, observo a mamada de perto e oriento você passo a passo.</p>
+                  <ul class="situ__list"><li>Avaliação da pega e da posição</li><li>Avaliação da sucção e das estruturas e funções orais do bebê</li><li>Plano de cuidado para a mãe e o bebê</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20sentindo%20dor%20ao%20amamentar%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-pega" aria-labelledby="tab-pega">
+                <div class="situ__emoji" aria-hidden="true">🍼</div>
+                <div>
+                  <h3>O bebê tem dificuldade na pega</h3>
+                  <p>Cada bebê tem o seu jeito de mamar. Avalio como ele suga, como está a pega e o que pode estar dificultando a mamada. A partir disso, construímos um plano possível para a rotina da sua família.</p>
+                  <ul class="situ__list"><li>Avaliação da mamada completa</li><li>Orientações sobre pega e posicionamento</li><li>Acompanhamento nas semanas seguintes</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20beb%C3%AA%20est%C3%A1%20com%20dificuldade%20na%20pega%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-leite" aria-labelledby="tab-leite">
+                <div class="situ__emoji" aria-hidden="true">🥛</div>
+                <div>
+                  <h3>Dúvidas sobre a produção de leite</h3>
+                  <p>Sensação de pouco leite, excesso ou insegurança sobre se o bebê está mamando o suficiente são preocupações muito comuns. Avalio a mamada e a dinâmica da amamentação e oriento você com base no que foi observado.</p>
+                  <ul class="situ__list"><li>Avaliação da mamada e da transferência de leite</li><li>Orientações sobre produção e extração de leite</li><li>Encaminhamento a outros profissionais, quando necessário</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20d%C3%BAvidas%20sobre%20a%20minha%20produ%C3%A7%C3%A3o%20de%20leite%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-desmame" aria-labelledby="tab-desmame">
+                <div class="situ__emoji" aria-hidden="true">🌙</div>
+                <div>
+                  <h3>Quero orientação sobre o desmame</h3>
+                  <p>O desmame pode ser planejado, gradual ou necessário por algum motivo. Respeito a decisão da sua família e ajudo a conduzir essa fase de forma cuidadosa para você e para a sua criança.</p>
+                  <ul class="situ__list"><li>Conversa sobre o momento e os objetivos da família</li><li>Plano de desmame gradual e respeitoso</li><li>Orientações sobre mamadeira, copo e chupeta</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20o%20desmame%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              </div>
             </div>
           </div>
-
-          <div class="situ__panel" role="tabpanel" id="p-pega" aria-labelledby="tab-pega">
-            <div class="situ__emoji" aria-hidden="true">🍼</div>
-            <div>
-              <h3>O bebê não pega o peito direito ou não ganha peso como esperado</h3>
-              <p>Cada bebê tem o seu jeito de mamar. Eu avalio como ele suga, como está a pega e o que pode estar dificultando a mamada. Depois, construímos juntas um caminho possível para a sua rotina.</p>
-              <ul class="situ__list"><li>Avaliação da mamada completa</li><li>Orientações sobre pega, posição e produção de leite</li><li>Acompanhamento de perto nas próximas semanas</li></ul>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20beb%C3%AA%20est%C3%A1%20com%20dificuldade%20na%20pega/ganho%20de%20peso%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+          <div class="area-panel" role="tabpanel" id="p-motricidade" aria-labelledby="tab-motricidade">
+            <h3 class="area-panel__title">👄 Motricidade orofacial</h3>
+            <div class="area-panel__grid">
+              <div class="situ__chips" role="tablist" aria-label="Situações em Motricidade orofacial" aria-orientation="vertical">
+                <button class="chip" type="button" role="tab" id="tab-frenulo" aria-controls="p-frenulo" aria-selected="true">Língua presa</button>
+                <button class="chip" type="button" role="tab" id="tab-mastigar" aria-controls="p-mastigar" aria-selected="false" tabindex="-1">Dificuldade para mastigar</button>
+                <button class="chip" type="button" role="tab" id="tab-engasgo" aria-controls="p-engasgo" aria-selected="false" tabindex="-1">Engasgos frequentes</button>
+                <button class="chip" type="button" role="tab" id="tab-alimentacao" aria-controls="p-alimentacao" aria-selected="false" tabindex="-1">Dificuldades na alimentação</button>
+                <button class="chip" type="button" role="tab" id="tab-respiracao" aria-controls="p-respiracao" aria-selected="false" tabindex="-1">Respiração pela boca</button>
+              </div>
+              <div class="situ__panels">
+              <div class="situ__panel is-active" role="tabpanel" id="p-frenulo" aria-labelledby="tab-frenulo">
+                <div class="situ__emoji" aria-hidden="true">👅</div>
+                <div>
+                  <h3>Dúvidas sobre a língua presa (frênulo)</h3>
+                  <p>A “língua presa” gera muitas dúvidas. Avalio o frênulo e, principalmente, como a criança usa a língua para mamar, comer e falar, e explico com calma o resultado e os próximos passos.</p>
+                  <ul class="situ__list"><li>Avaliação do frênulo da língua</li><li>Avaliação da função da língua</li><li>Acompanhamento após a frenotomia, quando indicada</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20d%C3%BAvidas%20sobre%20o%20fr%C3%AAnulo%20da%20l%C3%ADngua%20do%20meu%20filho%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-mastigar" aria-labelledby="tab-mastigar">
+                <div class="situ__emoji" aria-hidden="true">🍎</div>
+                <div>
+                  <h3>Dificuldade para mastigar</h3>
+                  <p>Engolir sem mastigar, preferir alimentos pastosos ou demorar muito nas refeições podem indicar alguma dificuldade nas funções orais. Avalio a mastigação e a deglutição e oriento a família sobre como estimular essas funções no dia a dia.</p>
+                  <ul class="situ__list"><li>Avaliação da mastigação e da deglutição</li><li>Orientações sobre consistências e utensílios</li><li>Acompanhamento conforme a necessidade</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20tem%20dificuldade%20para%20mastigar%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-engasgo" aria-labelledby="tab-engasgo">
+                <div class="situ__emoji" aria-hidden="true">😮‍💨</div>
+                <div>
+                  <h3>Engasgos frequentes nas mamadas ou nas refeições</h3>
+                  <p>Engasgos frequentes assustam. Avalio como a sua criança suga, mastiga e engole, e oriento sobre como tornar as mamadas e as refeições mais seguras.</p>
+                  <ul class="situ__list"><li>Avaliação da sucção, da mastigação e da deglutição</li><li>Orientações de posição e de ritmo</li><li>Encaminhamento a outros profissionais, quando necessário</li></ul>
+                  <p class="situ__note">Em caso de engasgo com falta de ar, procure atendimento de emergência imediatamente.</p>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20tem%20engasgos%20frequentes%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-alimentacao" aria-labelledby="tab-alimentacao">
+                <div class="situ__emoji" aria-hidden="true">🥦</div>
+                <div>
+                  <h3>Dificuldades na alimentação</h3>
+                  <p>Recusa, seletividade ou dificuldades na introdução alimentar tornam qualquer refeição tensa. Avalio as funções orais da sua criança e ajudo a tornar a hora de comer mais tranquila, respeitando o tempo dela.</p>
+                  <ul class="situ__list"><li>Avaliação das funções orais na alimentação</li><li>Orientações práticas para as refeições</li><li>Acompanhamento conforme a necessidade</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20tem%20dificuldades%20na%20alimenta%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-respiracao" aria-labelledby="tab-respiracao">
+                <div class="situ__emoji" aria-hidden="true">🌬️</div>
+                <div>
+                  <h3>Respiração pela boca</h3>
+                  <p>Dormir de boca aberta, roncar ou respirar pela boca durante o dia pode interferir nas funções orais e no desenvolvimento. Avalio a respiração e a postura da língua e dos lábios e, quando necessário, indico a avaliação de outros profissionais, como otorrinolaringologista e dentista.</p>
+                  <ul class="situ__list"><li>Avaliação da respiração e das funções orais</li><li>Exercícios e orientações para a rotina</li><li>Encaminhamento a outros profissionais, quando necessário</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20respira%20pela%20boca%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              </div>
             </div>
           </div>
-
-          <div class="situ__panel" role="tabpanel" id="p-frenulo" aria-labelledby="tab-frenulo">
-            <div class="situ__emoji" aria-hidden="true">👅</div>
-            <div>
-              <h3>Dúvidas sobre o frênulo da língua</h3>
-              <p>A “linguinha presa” gera muita dúvida. Eu avalio o frênulo e, principalmente, como o bebê usa a língua para mamar, e te explico com calma o resultado e os próximos passos.</p>
-              <ul class="situ__list"><li>Avaliação do frênulo da língua</li><li>Avaliação da função da língua na mamada</li><li>Acompanhamento depois da frenotomia, quando indicada</li></ul>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20d%C3%BAvidas%20sobre%20o%20fr%C3%AAnulo%20%28linguinha%29%20do%20meu%20beb%C3%AA%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
-            </div>
-          </div>
-
-          <div class="situ__panel" role="tabpanel" id="p-alimentacao" aria-labelledby="tab-alimentacao">
-            <div class="situ__emoji" aria-hidden="true">🥦</div>
-            <div>
-              <h3>A introdução alimentar está difícil</h3>
-              <p>Recusa, seletividade ou dificuldade para mastigar deixam qualquer refeição tensa. Eu avalio as funções orais do seu pequeno e te ajudo a tornar a hora de comer mais tranquila, respeitando o tempo dele.</p>
-              <ul class="situ__list"><li>Avaliação da mastigação e da deglutição</li><li>Orientações práticas para as refeições</li><li>Acompanhamento conforme a necessidade</li></ul>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20com%20dificuldade%20na%20introdu%C3%A7%C3%A3o%20alimentar%20do%20meu%20filho%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
-            </div>
-          </div>
-
-          <div class="situ__panel" role="tabpanel" id="p-engasgo" aria-labelledby="tab-engasgo">
-            <div class="situ__emoji" aria-hidden="true">😮‍💨</div>
-            <div>
-              <h3>Engasgos frequentes nas mamadas ou nas refeições</h3>
-              <p>Engasgos frequentes assustam. Eu avalio como o seu pequeno suga, mastiga e engole, e te oriento sobre como deixar as mamadas e as refeições mais seguras.</p>
-              <ul class="situ__list"><li>Avaliação da sucção, da mastigação e da deglutição</li><li>Orientações de posição e de ritmo</li><li>Encaminhamento a outros profissionais, quando necessário</li></ul>
-              <p class="situ__note">Em caso de engasgo com falta de ar, procure atendimento de emergência imediatamente.</p>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20tem%20engasgos%20frequentes%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
-            </div>
-          </div>
-
-          <div class="situ__panel" role="tabpanel" id="p-fala" aria-labelledby="tab-fala">
-            <div class="situ__emoji" aria-hidden="true">🗣️</div>
-            <div>
-              <h3>Atraso ou trocas na fala</h3>
-              <p>Eu também trocava sons quando era criança, e foi isso que me fez ser fono. Eu avalio a fala e a linguagem do seu pequeno e te dou orientações para estimular a comunicação no dia a dia.</p>
-              <ul class="situ__list"><li>Avaliação da fala e da linguagem</li><li>Orientações práticas para a família</li><li>Acompanhamento do desenvolvimento</li></ul>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20d%C3%BAvidas%20sobre%20a%20fala%20do%20meu%20filho%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
-            </div>
-          </div>
-
-          <div class="situ__panel" role="tabpanel" id="p-gestacao" aria-labelledby="tab-gestacao">
-            <div class="situ__emoji" aria-hidden="true">🤰</div>
-            <div>
-              <h3>Estou grávida e quero me preparar</h3>
-              <p>Dá para começar antes mesmo da chegada do bebê. Na preparação para a amamentação, conversamos sobre os primeiros dias, a pega, a rotina e o que esperar, para você chegar mais segura nesse momento.</p>
-              <ul class="situ__list"><li>Preparação para a amamentação</li><li>Orientações para os primeiros dias de vida</li><li>Acompanhamento depois do nascimento</li></ul>
-              <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Estou%20gr%C3%A1vida%20e%20gostaria%20de%20me%20preparar%20para%20a%20amamenta%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar com a Ley sobre isso</a>
+          <div class="area-panel" role="tabpanel" id="p-fala" aria-labelledby="tab-fala">
+            <h3 class="area-panel__title">💬 Fala e linguagem</h3>
+            <div class="area-panel__grid">
+              <div class="situ__chips" role="tablist" aria-label="Situações em Fala e linguagem" aria-orientation="vertical">
+                <button class="chip" type="button" role="tab" id="tab-naofala" aria-controls="p-naofala" aria-selected="true">Meu filho ainda não fala</button>
+                <button class="chip" type="button" role="tab" id="tab-trocas" aria-controls="p-trocas" aria-selected="false" tabindex="-1">Meu filho troca sons na fala</button>
+                <button class="chip" type="button" role="tab" id="tab-entender" aria-controls="p-entender" aria-selected="false" tabindex="-1">Tenho dificuldade para entender a fala do meu filho</button>
+                <button class="chip" type="button" role="tab" id="tab-gagueira" aria-controls="p-gagueira" aria-selected="false" tabindex="-1">Meu filho apresenta gagueira</button>
+                <button class="chip" type="button" role="tab" id="tab-comunicacao" aria-controls="p-comunicacao" aria-selected="false" tabindex="-1">Dificuldades na comunicação</button>
+              </div>
+              <div class="situ__panels">
+              <div class="situ__panel is-active" role="tabpanel" id="p-naofala" aria-labelledby="tab-naofala">
+                <div class="situ__emoji" aria-hidden="true">🧸</div>
+                <div>
+                  <h3>Meu filho ainda não fala</h3>
+                  <p>Cada criança tem o seu ritmo, mas alguns sinais merecem avaliação. Avalio a comunicação da sua criança como um todo (compreensão, gestos, interação e fala) e oriento a família sobre como estimular a linguagem no dia a dia.</p>
+                  <ul class="situ__list"><li>Avaliação da linguagem e da comunicação</li><li>Orientações práticas para a família</li><li>Acompanhamento do desenvolvimento</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20ainda%20n%C3%A3o%20fala%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-trocas" aria-labelledby="tab-trocas">
+                <div class="situ__emoji" aria-hidden="true">🔤</div>
+                <div>
+                  <h3>Meu filho troca sons na fala</h3>
+                  <p>Eu também troquei sons na infância e precisei de acompanhamento fonoaudiológico, e foi essa experiência que me levou à Fonoaudiologia. Avalio os sons da fala da sua criança e planejo a intervenção com estratégias individualizadas e lúdicas.</p>
+                  <ul class="situ__list"><li>Avaliação dos sons da fala</li><li>Terapia com estratégias lúdicas</li><li>Orientações para a família</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20troca%20sons%20na%20fala%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-entender" aria-labelledby="tab-entender">
+                <div class="situ__emoji" aria-hidden="true">👂</div>
+                <div>
+                  <h3>É difícil entender a fala do meu filho</h3>
+                  <p>Quando a família ou outras pessoas têm dificuldade para entender a criança, isso pode gerar frustração para todos. Avalio a fala e a linguagem para compreender o que está acontecendo e planejar a intervenção.</p>
+                  <ul class="situ__list"><li>Avaliação da fala e da linguagem</li><li>Plano terapêutico individualizado</li><li>Orientações para a família e a escola</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Tenho%20dificuldade%20para%20entender%20a%20fala%20do%20meu%20filho%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-gagueira" aria-labelledby="tab-gagueira">
+                <div class="situ__emoji" aria-hidden="true">💭</div>
+                <div>
+                  <h3>Meu filho apresenta gagueira</h3>
+                  <p>Repetições, prolongamentos ou bloqueios na fala costumam preocupar a família. Avalio a fluência da sua criança e oriento sobre como agir no dia a dia, com acolhimento e sem pressão.</p>
+                  <ul class="situ__list"><li>Avaliação da fluência da fala</li><li>Orientações para a família e a escola</li><li>Acompanhamento conforme a necessidade</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20apresenta%20gagueira%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              <div class="situ__panel" role="tabpanel" id="p-comunicacao" aria-labelledby="tab-comunicacao">
+                <div class="situ__emoji" aria-hidden="true">🤝</div>
+                <div>
+                  <h3>Dificuldades na comunicação</h3>
+                  <p>Algumas crianças têm dificuldade para se expressar, interagir ou ser compreendidas. Avalio a comunicação de forma ampla e, quando indicado, utilizo a Comunicação Aumentativa e Alternativa (CAA), área em que tenho especialização.</p>
+                  <ul class="situ__list"><li>Avaliação da comunicação e da interação</li><li>Comunicação Aumentativa e Alternativa (CAA), quando indicada</li><li>Orientações para a família e a escola</li></ul>
+                  <a class="btn btn--primary" href="https://wa.me/5511982905103?text=Oi%2C%20Ley%21%20Vim%20pelo%20site.%20Meu%20filho%20tem%20dificuldades%20na%20comunica%C3%A7%C3%A3o%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar sobre isso no WhatsApp</a>
+                </div>
+              </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- COMO EU AJUDO: três pilares -->
+    <!-- ÁREAS DE ATUAÇÃO -->
     <section class="section" id="como-ajudo">
       <div class="container">
         <div class="section__head reveal">
-          <p class="eyebrow">Como eu ajudo</p>
-          <h2>Três pilares do meu <span class="mark">cuidado</span></h2>
+          <p class="eyebrow">Áreas de atuação</p>
+          <h2>Minhas <span class="mark">áreas de atuação</span></h2>
         </div>
         <div class="pillars">
           <article class="pillar pillar--lilac reveal">
             <div class="pillar__emoji" aria-hidden="true">🤱</div>
             <h3>Amamentação</h3>
-            <p>Da preparação na gestação aos primeiros dias de vida e além, com avaliação cuidadosa e orientação para você e para o bebê.</p>
-            <ul class="tags"><li>Pega e mamada</li><li>Dor ao amamentar</li><li>Produção de leite</li><li>Frênulo</li><li>Pós-frenotomia</li><li>Volta ao trabalho</li></ul>
+            <p>Acompanhamento desde a gestação até o desmame, considerando as necessidades da mãe e do bebê, a dinâmica da amamentação e as funções orais envolvidas nesse processo.</p>
           </article>
           <article class="pillar pillar--mint reveal">
             <div class="pillar__emoji" aria-hidden="true">👄</div>
             <h3>Motricidade orofacial</h3>
-            <p>Avaliação e acompanhamento das funções orais, respeitando o tempo e as necessidades de cada criança.</p>
-            <ul class="tags"><li>Sucção</li><li>Mastigação</li><li>Deglutição</li><li>Respiração</li><li>Introdução alimentar</li><li>Engasgos</li></ul>
+            <p>Avaliação e acompanhamento das estruturas e funções relacionadas à sucção, à respiração, à mastigação, à deglutição e à fala, considerando suas relações com o desenvolvimento infantil.</p>
           </article>
           <article class="pillar pillar--blush reveal">
             <div class="pillar__emoji" aria-hidden="true">💬</div>
             <h3>Fala e linguagem infantil</h3>
-            <p>Avaliação e acompanhamento do desenvolvimento da comunicação, com orientações práticas para o dia a dia.</p>
-            <ul class="tags"><li>Atraso de fala</li><li>Trocas de sons</li><li>Linguagem</li><li>Comunicação alternativa</li></ul>
+            <p>Avaliação e intervenção nas dificuldades relacionadas ao desenvolvimento da fala, da linguagem e da comunicação, com estratégias individualizadas que favoreçam a participação da criança em seus diferentes ambientes.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SOBRE MIM -->
+    <!-- MINHA HISTÓRIA -->
     <section class="section section--blush" id="sobre">
       <div class="container about">
         <div class="about__media reveal">
           <div class="about__photo">
             <img src="images/leylanne-palestra.jpg" alt="Leylanne De Robertis falando ao microfone durante uma palestra em congresso" width="800" height="1422" loading="lazy" decoding="async">
           </div>
-          <p class="about__bubble">Fica aqui que eu te ajudo! 💜</p>
         </div>
         <div class="about__text reveal">
-          <p class="eyebrow eyebrow--lilac">Sobre mim</p>
+          <p class="eyebrow eyebrow--lilac">Minha história</p>
           <h2>Muito prazer, eu sou a <span class="mark">Ley!</span></h2>
-          <p>Meu nome é Leylanne De Robertis, sou <strong>fonoaudióloga infantil e consultora em amamentação</strong>. Me formei em Fonoaudiologia pelo Centro Universitário São Camilo, em São Paulo, em 2007, e há quase duas décadas atuo em hospitais, ambulatórios, domicílios e consultório. Também sou a voz por trás do <strong>Fonoessence</strong> e do podcast <strong>“Fono, Pod?”</strong>.</p>
-          <p>Quando criança, eu trocava sons na fala, e foi ali que decidi ser fono. Anos depois, numa UTI neonatal, vivi a experiência que mudou a minha forma de trabalhar.</p>
-          <p>Minhas formações em sono infantil e em educação parental ampliam o meu olhar clínico e me ajudam a entender o desenvolvimento da criança como um todo, com o comportamento, os vínculos e a rotina da família. Meu trabalho é olhar para o seu pequeno com atenção e para você com carinho.</p>
+          <p>Minha história com a Fonoaudiologia começou ainda na infância, quando precisei de acompanhamento fonoaudiológico para a minha fala. Anos mais tarde, essa experiência se transformou em profissão e propósito.</p>
+          <p>Sou <strong>fonoaudióloga formada pelo Centro Universitário São Camilo, em 2007, e consultora em amamentação</strong>.</p>
+          <p>Ao longo de quase duas décadas, construí uma trajetória que reúne experiências em maternidades, unidades de terapia intensiva neonatal e pediátrica, ambulatórios, atendimento domiciliar e consultório.</p>
+          <p>Participei da implantação do serviço de Fonoaudiologia no Hospital Municipal M’Boi Mirim, atuei no Hospital Israelita Albert Einstein e fui responsável pela assistência fonoaudiológica na UTI pediátrica do Hospital São Camilo Santana.</p>
+          <p>Em 2015, fundei a <strong>FonoEssence</strong>, empresa que traduz minha filosofia de cuidado e meu compromisso com o desenvolvimento infantil.</p>
+          <p>Acredito que cada criança carrega uma história única. Por isso, minha atuação integra conhecimento científico, experiência clínica e ludicidade, respeitando as particularidades de cada criança e os valores de cada família.</p>
 
           <div class="signature">
             <span class="signature__emoji" aria-hidden="true">🎓</span>
             <div><strong>Fonoaudióloga Infantil e Consultora em Amamentação</strong><span>CRFa 2-16423</span></div>
           </div>
+
 
           <details class="credentials">
             <summary>Ver minha formação completa</summary>
@@ -301,9 +411,27 @@
           </details>
           <a class="btn btn--primary" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-            Quero conversar com a Ley
+            Agendar uma avaliação
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- MEU OLHAR PARA O CUIDADO -->
+    <section class="section section--lilac" id="cuidado">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--lilac">Meu olhar para o cuidado</p>
+          <h2>Cada criança tem sua história. <span class="mark">Cada família, suas necessidades.</span></h2>
+          <p>Meu trabalho começa com uma escuta atenta e uma avaliação criteriosa, buscando compreender os fatores que influenciam o desenvolvimento e a rotina de cada criança.</p>
+        </div>
+        <ul class="care">
+          <li class="care__item reveal"><span class="care__emoji" aria-hidden="true">🔬</span><h3>Ciência e experiência</h3><p>Condutas fundamentadas em evidências científicas, atualização profissional contínua e experiência clínica.</p></li>
+          <li class="care__item reveal"><span class="care__emoji" aria-hidden="true">🧩</span><h3>Cuidado individualizado</h3><p>Planejamento terapêutico construído a partir das habilidades, necessidades e particularidades de cada criança.</p></li>
+          <li class="care__item reveal"><span class="care__emoji" aria-hidden="true">🪁</span><h3>Respeito à infância</h3><p>O brincar, o vínculo e a segurança emocional fazem parte do processo terapêutico.</p></li>
+          <li class="care__item reveal"><span class="care__emoji" aria-hidden="true">🏡</span><h3>Família como parceira</h3><p>Orientações claras e estratégias que possam ser incorporadas à rotina familiar.</p></li>
+          <li class="care__item reveal"><span class="care__emoji" aria-hidden="true">🌿</span><h3>Olhar integral</h3><p>Consideração dos aspectos relacionados à alimentação, ao sono, ao comportamento, à comunicação e ao ambiente em que a criança se desenvolve.</p></li>
+        </ul>
       </div>
     </section>
 
@@ -318,9 +446,9 @@
           </button>
         </div>
         <div class="watch__text reveal">
-          <p class="eyebrow">Me conheça de perto</p>
-          <h2>Dá o play e <span class="mark">vem me conhecer</span> 🎙️</h2>
-          <p>No podcast <strong>“Fono, Pod?”</strong>, eu conto a minha história e converso sobre amamentação, chupeta, mamadeira e fala. No Instagram você acompanha o dia a dia do consultório e as histórias das famílias que acompanho.</p>
+          <p class="eyebrow">Conheça um pouco mais sobre mim</p>
+          <h2>Conheça <span class="mark">minha história</span> no podcast 🎙️</h2>
+          <p>No podcast <strong>“Fono, Pod?”</strong>, eu conto a minha história e converso sobre amamentação, chupeta, mamadeira e fala. No Instagram, compartilho orientações sobre amamentação, alimentação e desenvolvimento da fala.</p>
           <div class="handle">
             <img src="images/leylanne-retrato.webp" alt="" width="1080" height="1350" loading="lazy" decoding="async">
             <div><strong>@fonoleylanne</strong><span>Dicas sobre amamentação, alimentação e fala</span></div>
@@ -328,7 +456,7 @@
           <div class="watch__actions">
             <a class="btn btn--primary" href="https://www.instagram.com/fonoleylanne/" target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
-              Me siga no Instagram
+              Seguir no Instagram
             </a>
             <a class="btn btn--outline" href="https://www.youtube.com/@LeylanneDeRobertisFonoessence" target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg>
@@ -343,13 +471,13 @@
     <section class="section section--mint" id="como-funciona">
       <div class="container">
         <div class="section__head reveal">
-          <p class="eyebrow">Como funciona</p>
-          <h2>Simples, do primeiro <span class="mark mark--lilac">“oi”</span> ao acompanhamento</h2>
+          <p class="eyebrow">Passo a passo</p>
+          <h2>Como funciona o <span class="mark mark--lilac">atendimento</span></h2>
         </div>
         <ol class="steps">
           <li class="step reveal">
             <span class="step__num" aria-hidden="true">💬</span>
-            <div><span class="step__tag">Passo 1</span><h3>Você me chama no WhatsApp</h3><p>Você me conta um pouquinho do que está acontecendo com você e com o seu pequeno.</p></div>
+            <div><span class="step__tag">Passo 1</span><h3>Entre em contato pelo WhatsApp</h3><p>Conte um pouco sobre o que está acontecendo com a sua criança e com a sua família.</p></div>
           </li>
           <li class="step reveal">
             <span class="step__num" aria-hidden="true">📅</span>
@@ -387,7 +515,7 @@
           </details>
           <details class="faq__item">
             <summary>Onde são os atendimentos? Você atende online?</summary>
-            <div class="faq__body"><p>Atendo de três formas: no consultório, na Vila Andrade, em São Paulo; online; e em domicílio, nas zonas Sul e Oeste de São Paulo, conforme a agenda e a localização. Na primeira conversa pelo WhatsApp, vemos juntas qual formato é o mais indicado para o seu caso.</p></div>
+            <div class="faq__body"><p>Atendo de três formas: no consultório, na Vila Andrade, em São Paulo; online; e em domicílio, nas zonas Sul e Oeste de São Paulo, conforme a agenda e a localização. Na primeira conversa pelo WhatsApp, definimos qual formato é o mais indicado para o seu caso.</p></div>
           </details>
           <details class="faq__item">
             <summary>Aceita convênio ou só particular?</summary>
@@ -398,7 +526,7 @@
             <div class="faq__body"><p>Os atendimentos duram de 50 a 60 minutos, conforme a modalidade e as necessidades de cada criança.</p></div>
           </details>
         </div>
-        <p class="faq__more reveal">Ficou com outra dúvida? <a href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">Me chama no WhatsApp</a> 💬</p>
+        <p class="faq__more reveal">Ficou com outra dúvida? <a href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">Entre em contato pelo WhatsApp</a>.</p>
       </div>
     </section>
 
@@ -410,9 +538,9 @@
             <img src="images/leylanne-consultorio.jpg" alt="Leylanne De Robertis sorrindo em sua mesa de atendimento, com notebook e uma almofada de amamentação" width="810" height="444" loading="lazy" decoding="async">
           </div>
           <div class="final__text">
-            <p class="eyebrow">Te espero 💜</p>
-            <h2>Vamos cuidar juntas do seu pequeno?</h2>
-            <p>Me chama no WhatsApp e conta o que está acontecendo. Eu te respondo com carinho.</p>
+            <p class="eyebrow">Agende sua avaliação</p>
+            <h2>Vamos cuidar do desenvolvimento da sua criança?</h2>
+            <p>Entre em contato pelo WhatsApp e conte o que está acontecendo. Minha equipe está disponível para orientar você.</p>
             <a class="btn btn--primary btn--lg" href="https://wa.me/message/E7HMR4YY77UUF1" target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
               Agendar pelo WhatsApp
@@ -442,7 +570,7 @@
         <div class="footer__brand"><span class="brand__mark" aria-hidden="true">L</span><p class="footer__name">Leylanne De Robertis</p></div>
         <p>Fonoaudióloga Infantil e Consultora em Amamentação · CRFa 2-16423</p>
         <p class="footer__small">Rua Jandiatuba, 143, Sala 705, Vila Andrade, São Paulo (SP) · Consultório, online e domiciliar</p>
-        <p class="footer__small">Fonoessence · Para sua criança mamar, comer e falar melhor.</p>
+        <p class="footer__small">FonoEssence · Para sua criança mamar, comer e falar melhor.</p>
       </div>
       <ul class="footer__social">
         <li><a href="https://www.instagram.com/fonoleylanne/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
