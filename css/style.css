@@ -207,11 +207,12 @@ p { margin: 0 0 1em; }
 .section--mint .eyebrow { background: #fff; }
 .section--blush { background: var(--blush-100); }
 .section__head { max-width: 40rem; margin: 0 auto 2.2rem; text-align: center; }
-.section__head p { color: var(--text-soft); }
+.section__head h2 { text-wrap: balance; }
+.section__head p { color: var(--text-soft); text-wrap: balance; }
 .wave { display: block; width: 100%; height: 40px; }
 
 /* ---------- Seletor de situação ---------- */
-.situ { max-width: 1040px; margin: 0 auto; }
+.situ { margin: 0 auto; }
 .situ__chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin-bottom: 1.4rem; }
 .chip {
   display: inline-flex; align-items: center; gap: .45rem;
@@ -450,8 +451,10 @@ p { margin: 0 0 1em; }
 }
 @media (min-width: 1100px) {
   .trust__list { grid-template-columns: repeat(4, 1fr); }
-  .care { grid-template-columns: repeat(5, 1fr); }
-  .care__item:last-child { grid-column: auto; }
+  /* 3 cartões em cima, 2 centralizados embaixo */
+  .care { grid-template-columns: repeat(6, 1fr); }
+  .care__item, .care__item:last-child { grid-column: span 2; }
+  .care__item:nth-child(4) { grid-column: 2 / span 2; }
 }
 
 /* ---------- Animações de entrada ---------- */
@@ -493,7 +496,22 @@ p { margin: 0 0 1em; }
   .lead { margin-inline: 0; }
   .hero__actions, .hero__where { justify-content: flex-start; }
   .hero__media { width: 100%; max-width: 440px; }
-  
+
+  .section { padding: 6rem 0; }
+  .pillars { grid-template-columns: repeat(3, 1fr); }
+  .about { grid-template-columns: .9fr 1.1fr; gap: 4.5rem; }
+  .about__media { position: sticky; top: calc(var(--header-h) + 2rem); width: 100%; }
+  .watch { grid-template-columns: 1.15fr .85fr; gap: 3.5rem; }
+  .watch__actions { justify-content: flex-start; }
+  .final { grid-template-columns: 1fr 1fr; }
+  .final__photo { order: 2; padding: 0; position: relative; }
+  .final__photo img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; border-radius: 0; object-fit: cover; object-position: 50% 50%; }
+  .final__text { padding: 3.2rem 2.8rem; align-self: center; text-align: left; }
+  .location { grid-template-columns: 1fr 1.4fr; }
+  .footer { padding-bottom: 3rem; }
+  .footer__inner { flex-direction: row; justify-content: space-between; align-items: center; }
+}
+
 @media (min-width: 960px) and (max-width: 1179px) {
   .brand__role-short { display: inline; }
   .brand__role-full { display: none; }
