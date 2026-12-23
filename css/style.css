@@ -21,6 +21,7 @@
   --sun-100: #fff4dc;
   --white: #fff;
   --offwhite: #fdfbfe;
+  --font-logo: "Cormorant Garamond", Georgia, serif;
   --text: #2b2433;
   --text-soft: #5d5568;
 
@@ -124,16 +125,19 @@ p { margin: 0 0 1em; }
 
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; min-width: 0; }
 .brand__mark {
-  flex-shrink: 0; width: 40px; height: 40px; border-radius: 14px;
-  display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
-  color: #fff; font-family: var(--font-title); font-weight: 700; font-size: 1.15rem;
-  transform: rotate(-6deg);
+  flex-shrink: 0; width: 46px; height: 46px; overflow: visible;
+  fill: none; stroke: var(--purple-700); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;
 }
+.brand__dot { fill: var(--logo-dot, var(--mint-600)); stroke: none; }
 .brand__text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-.brand__name { font-family: var(--font-title); font-weight: 700; font-size: 1.08rem; color: var(--purple-700); }
-.brand__role { font-size: .78rem; color: var(--mint-600); font-weight: 500; }
+.brand__name { font-family: var(--font-logo); font-weight: 600; font-size: 1.55rem; line-height: 1; white-space: nowrap; color: var(--purple-700); }
+.brand__role { margin-top: .22rem; font-size: .78rem; color: var(--mint-600); font-weight: 500; }
 .brand__role-full { display: none; }
+@media (max-width: 359px) {
+  .brand { gap: .45rem; }
+  .brand__mark { width: 36px; height: 36px; }
+  .brand__name { font-size: 1.25rem; }
+}
 
 .menu-toggle {
   display: inline-flex; flex-direction: column; justify-content: center; gap: 5px;
@@ -381,7 +385,9 @@ p { margin: 0 0 1em; }
 .footer__inner { display: flex; flex-direction: column; gap: 1.5rem; }
 .footer p { margin: 0 0 .35rem; }
 .footer__brand { display: flex; align-items: center; gap: .7rem; margin-bottom: .7rem; }
-.footer__name { font-family: var(--font-title); font-weight: 700; font-size: 1.25rem; color: #fff; margin: 0 !important; }
+.footer__brand { --logo-dot: var(--mint-400); }
+.footer__brand .brand__mark { width: 54px; height: 54px; stroke: #fff; }
+.footer__name { font-family: var(--font-logo); font-weight: 600; font-size: 1.8rem; line-height: 1; color: #fff; margin: 0 !important; }
 .footer__small { font-size: .85rem; opacity: .75; }
 .footer__social { list-style: none; margin: 0; padding: 0; display: flex; gap: .7rem; }
 .footer__social a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 16px; background: rgba(255,255,255,.1); color: #fff; transition: background .2s; }
